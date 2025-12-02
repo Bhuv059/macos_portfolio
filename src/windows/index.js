@@ -1,3 +1,13 @@
 import Terminal from "#windows/Terminal.jsx";
+import Safari from "#windows/Safari.jsx";
+import Resume from "#windows/Resume.jsx";
+import Finder from "#windows/Finder.jsx";
+import Text from "#windows/Text.jsx";
+import ImageContent from "#windows/Image.jsx";
+import ContactWindow from "#windows/Contact.jsx";
+import Photos from "#windows/Photos.jsx";
 
-export { Terminal}
+
+
+export { Terminal, Safari, Resume, Finder, Text, ImageContent, ContactWindow, Photos}
+
